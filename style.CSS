@@ -1,0 +1,14 @@
+form{
+    background-color: rgb(218, 215, 215);
+}
+legend{
+    color: rgb(38, 39, 38);
+    
+}
+a{
+    color: forestgreen;
+}
+button{
+    color: rgb(245, 240, 240);
+    background-color: rgb(25, 57, 103);
+}
